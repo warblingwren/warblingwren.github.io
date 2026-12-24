@@ -79,3 +79,5 @@ Plain-language guides that explain what the app and the reference show. Most are
 ## About
 
 Warbling Wren is made by Matt, a computer scientist, guitarist and piano student, who wanted one place that shows piano and guitar chords together and makes theory fun to learn. You can read the full story on the [About page](https://warblingwren.com/about/).
+
+
